@@ -55,8 +55,8 @@ Aurila.io is a modern, AI-powered content creation platform built with PHP that 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/aurilaio.git
-   cd aurilaio
+   git clone https://github.com/yourusername/aurila-io.git
+   cd aurila-io
    ```
 
 2. **Configure environment**
